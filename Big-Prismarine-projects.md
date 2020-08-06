@@ -9,12 +9,10 @@ also go to [https://github.com/PrismarineJS/mineflayer/issues/974](https://githu
 * one of the original goal of mineflayer, and still a very interesting usecase today was to make possible a bot that can solve the game, can we do this as part of https://github.com/PrismarineJS/mineflayer/issues/981 ?
 
 ## visualization
-* displaying the world of the bot/server in a browser would be amazing [PrismarineJS/prismarine-world#17](https://github.com/PrismarineJS/prismarine-world/issues/17)
-* related [#334](https://github.com/PrismarineJS/mineflayer/issues/334)
+* improve on top of https://github.com/PrismarineJS/prismarine-viewer
 
 ## easier maintenance
 * better procedure to update mcdata, see [PrismarineJS/minecraft-data#283](https://github.com/PrismarineJS/minecraft-data/issues/283)
-* update flying-squid to latest versions [PrismarineJS/flying-squid#341](https://github.com/PrismarineJS/flying-squid/issues/341)
 
 ## more protocol support
 * bedrock is the future of minecraft, let's have support for it [PrismarineJS/node-minecraft-protocol#235](https://github.com/PrismarineJS/node-minecraft-protocol/issues/235)
